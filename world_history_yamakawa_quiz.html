@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10251f">
+<title>世界史 用語トレーニング｜山川・詳説世界史</title>
+<style>
+:root{--bg:#f3f1e9;--paper:#fffdf7;--ink:#17231f;--muted:#69756e;--line:#e1e3d9;--green:#173c30;--green2:#245a46;--lime:#d9e9b5;--gold:#d1a85a;--red:#a64036;--blue:#426a86;--shadow:0 12px 35px rgba(25,48,39,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;line-height:1.6}button,select,input{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:0 auto;padding:22px 22px 56px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 22px}.brand{display:flex;align-items:center;gap:11px}.mark{width:39px;height:39px;border-radius:12px;background:var(--green);color:#f3f1e9;display:grid;place-items:center;font-family:Georgia,serif;font-size:21px;font-weight:700}.brand-title{font-weight:800;letter-spacing:.03em}.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.14em}.top-note{font-size:12px;color:var(--muted)}
+.hero{background:var(--green);color:#f7f4e9;border-radius:22px;padding:30px 32px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"WORLD HISTORY";position:absolute;right:-10px;bottom:-34px;font:700 clamp(48px,9vw,108px)/1 Georgia,serif;color:rgba(255,255,255,.055);letter-spacing:-.06em;white-space:nowrap}.eyebrow{font-size:11px;letter-spacing:.18em;color:#c5d5c7;text-transform:uppercase}.hero h1{margin:8px 0 6px;font-size:clamp(25px,4vw,37px);line-height:1.25;letter-spacing:.02em}.hero p{margin:0;color:#d3dfd5;font-size:14px;max-width:650px}.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.pill{border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:5px 10px;font-size:11px;color:#e2eadf}
+.layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.settings{padding:20px;position:sticky;top:12px}.section-label{font-size:11px;font-weight:800;letter-spacing:.13em;color:var(--muted);margin-bottom:10px}.field{margin-bottom:19px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px}.field select,.typing-input{width:100%;border:1px solid #d9ded4;border-radius:11px;background:#fff;padding:12px 13px;color:var(--ink);outline:none}.field select:focus,.typing-input:focus{border-color:var(--green2);box-shadow:0 0 0 3px rgba(36,90,70,.1)}.mode-switch{display:grid;grid-template-columns:1fr 1fr;background:#edf0e8;padding:4px;border-radius:12px;gap:4px}.mode-btn{border:0;background:transparent;color:var(--muted);border-radius:9px;padding:10px 8px;font-size:13px;font-weight:700}.mode-btn.active{background:var(--paper);color:var(--green);box-shadow:0 2px 7px rgba(20,45,34,.09)}.primary{width:100%;border:0;border-radius:12px;padding:13px 16px;background:var(--green);color:white;font-weight:800;letter-spacing:.02em;transition:.15s}.primary:hover{background:var(--green2);transform:translateY(-1px)}.secondary{border:1px solid #d8ded3;background:#fff;color:var(--green);border-radius:10px;padding:9px 12px;font-size:12px;font-weight:700}.secondary:hover{background:#eff4eb}.stats{border-top:1px solid var(--line);padding-top:16px;margin-top:18px}.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.stat{background:#f3f4ed;border-radius:11px;padding:11px}.stat strong{display:block;font-size:22px;line-height:1.1;color:var(--green);font-variant-numeric:tabular-nums}.stat span{font-size:10px;color:var(--muted)}.tiny-note{font-size:11px;color:var(--muted);margin:14px 0 0}
+.main{min-height:580px}.welcome{padding:26px}.welcome h2{font-size:22px;margin:0 0 8px}.welcome>p{margin:0;color:var(--muted);font-size:13px}.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}.chapter-card{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fffefa;text-align:left;transition:.15s;min-width:0}.chapter-card:hover{border-color:#8ba38f;transform:translateY(-1px)}.chapter-no{display:inline-block;font:700 11px Georgia,serif;color:var(--green2);background:#eaf0e2;padding:3px 7px;border-radius:6px;margin-bottom:7px}.chapter-card strong{display:block;font-size:12px;line-height:1.45}.chapter-card small{font-size:10px;color:var(--muted)}.part-heading{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.08em;color:var(--muted);margin:12px 0 0}.part-heading:after{content:"";height:1px;background:var(--line);flex:1}
+.quiz{padding:24px;display:none}.quiz.show{display:block}.quiz-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:16px}.chip{font-size:11px;font-weight:700;padding:5px 9px;border-radius:99px;background:#edf1e8;color:var(--green2)}.q-count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}.progress{height:6px;border-radius:99px;background:#e9ece3;overflow:hidden;margin-bottom:23px}.progress>span{height:100%;display:block;width:0;background:var(--green2);border-radius:99px;transition:width .25s}.question-type{font-size:11px;color:var(--muted);letter-spacing:.1em;margin-bottom:8px}.question{font-size:clamp(19px,3vw,25px);font-weight:800;line-height:1.55;margin:0 0 22px;letter-spacing:.01em}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{min-height:61px;border:1px solid #dfe3d9;background:#fffefa;border-radius:12px;padding:12px 14px;text-align:left;display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:650;font-size:14px;transition:.15s}.choice:hover:not(:disabled){border-color:#78947f;background:#f5f8f0}.choice:disabled{cursor:default;opacity:1}.choice .letter{width:27px;height:27px;flex:0 0 27px;border-radius:8px;background:#eff1e9;display:grid;place-items:center;color:var(--green2);font-size:12px;font-weight:800}.choice.correct{border-color:#6f9b70;background:#edf6e9}.choice.correct .letter{background:#d5e9d0;color:#285b33}.choice.wrong{border-color:#d28b83;background:#fbefed}.choice.wrong .letter{background:#f2d9d6;color:#8f3028}.typing-row{display:flex;gap:9px}.typing-input{font-size:16px;min-width:0}.typing-submit{border:0;background:var(--green);color:#fff;border-radius:11px;padding:0 19px;font-weight:800;white-space:nowrap}.typing-submit:disabled{opacity:.45;cursor:default}.feedback{display:none;margin-top:19px;border-radius:13px;padding:15px 16px;background:#f0f4eb;border:1px solid #dce7d7}.feedback.show{display:block}.feedback.bad{background:#fbf0ed;border-color:#efd5d0}.feedback-title{font-weight:850;font-size:14px}.feedback-answer{font-size:13px;margin-top:4px}.feedback-explain{font-size:12px;color:#56645b;margin-top:8px}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.next-btn{border:0;background:var(--green);color:#fff;padding:11px 18px;border-radius:10px;font-weight:800}.next-btn:hover{background:var(--green2)}.subtle-btn{border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 13px;border-radius:10px;font-size:12px}
+.result{display:none;padding:27px}.result.show{display:block}.result-top{text-align:center;padding:10px 0 22px}.result-kicker{font-size:11px;color:var(--muted);letter-spacing:.14em}.result-score{font:700 58px/1.1 Georgia,serif;color:var(--green);margin:12px 0 5px}.result-top p{color:var(--muted);margin:0;font-size:13px}.result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:17px 0 22px}.missed-title{font-size:14px;font-weight:800;border-top:1px solid var(--line);padding-top:18px}.missed-item{border-bottom:1px solid var(--line);padding:12px 0}.missed-item strong{font-size:13px}.missed-item p{margin:4px 0 0;color:var(--muted);font-size:12px}.empty{background:#f1f5ed;border-radius:12px;padding:18px;text-align:center;color:var(--green2);font-size:13px;font-weight:700}.footer{margin-top:22px;text-align:center;color:#7c877f;font-size:10px;line-height:1.7}.hidden{display:none!important}
+@media(max-width:800px){.app{padding:13px 13px 40px}.layout{grid-template-columns:1fr}.settings{position:static}.main{min-height:0}.hero{padding:24px 22px}.topbar{padding-bottom:14px}.top-note{display:none}.chapter-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.choices{grid-template-columns:1fr}.chapter-grid{grid-template-columns:1fr}.quiz,.welcome,.result{padding:18px}.typing-row{flex-direction:column}.typing-submit{padding:12px}.quiz-head{align-items:flex-start}.hero-meta{margin-top:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="mark">W</div><div><div class="brand-title">WORLD HISTORY / QUIZ</div><div class="brand-sub">YAMAKAWA · TEXTBOOK ALIGNED</div></div></div>
+    <div class="top-note">学んだ用語を、思い出して定着させる。</div>
+  </header>
+  <section class="hero">
+    <div class="eyebrow">HISTORY VOCABULARY TRAINING</div>
+    <h1>世界史 用語トレーニング</h1>
+    <p>章を選んで、4択またはタイピングで用語を確認。間違えた問題は最後にまとめて復習できます。</p>
+    <div class="hero-meta"><span class="pill">全19章</span><span class="pill">4択・入力式</span><span class="pill">進捗を端末に保存</span></div>
+  </section>
+  <div class="layout">
+    <aside class="panel settings">
+      <div class="section-label">STUDY SETTINGS</div>
+      <div class="field"><label for="chapterSelect">① 学習する章</label><select id="chapterSelect"><option value="all">全章から出題</option></select></div>
+      <div class="field"><label>② 解答形式</label><div class="mode-switch"><button class="mode-btn active" data-mode="choice" type="button">4択問題</button><button class="mode-btn" data-mode="typing" type="button">タイピング</button></div></div>
+      <div class="field"><label for="countSelect">③ 出題数</label><select id="countSelect"><option value="5">5問</option><option value="10" selected>10問</option><option value="20">20問</option><option value="all">全問</option></select></div>
+      <button class="primary" id="startBtn" type="button">学習をスタート →</button>
+      <div class="stats">
+        <div class="section-label">YOUR PROGRESS</div>
+        <div class="statgrid"><div class="stat"><strong id="totalAnswered">0</strong><span>累計解答数</span></div><div class="stat"><strong id="accuracy">—</strong><span>累計正答率</span></div></div>
+        <p class="tiny-note">解答数・正答数はこの端末のブラウザ内に保存されます。</p>
+      </div>
+    </aside>
+    <main class="main">
+      <section class="panel welcome" id="welcome">
+        <div class="section-label">CHAPTER INDEX</div>
+        <h2>学習する章を選ぼう。</h2>
+        <p>下の章カードを押すと、その章を選択してすぐに学習を始められます。</p>
+        <div class="chapter-grid" id="chapterGrid"></div>
+      </section>
+      <section class="panel quiz" id="quiz" aria-live="polite">
+        <div class="quiz-head"><span class="chip" id="chapterChip">第1章</span><span class="q-count" id="qCount">1 / 10</span></div>
+        <div class="progress"><span id="progressBar"></span></div>
+        <div class="question-type" id="questionType">次の説明にあてはまる用語は？</div>
+        <h2 class="question" id="questionText">問題文</h2>
+        <div id="answerArea"></div>
+        <div class="feedback" id="feedback" role="status"><div class="feedback-title" id="feedbackTitle"></div><div class="feedback-answer" id="feedbackAnswer"></div><div class="feedback-explain" id="feedbackExplain"></div></div>
+        <div class="quiz-actions"><button class="subtle-btn" id="quitBtn" type="button">章選択に戻る</button><button class="next-btn hidden" id="nextBtn" type="button">次の問題 →</button></div>
+      </section>
+      <section class="panel result" id="result" aria-live="polite">
+        <div class="result-top"><div class="result-kicker">SESSION COMPLETE</div><div class="result-score" id="resultScore">8 / 10</div><p id="resultMessage">よくできました。</p></div>
+        <div class="result-actions"><button class="primary" style="width:auto" id="retryWrongBtn" type="button">間違えた問題を復習</button><button class="secondary" id="againBtn" type="button">同じ条件でもう一度</button><button class="secondary" id="homeBtn" type="button">章選択へ戻る</button></div>
+        <div class="missed-title">今回の間違い</div><div id="missedList"></div>
+      </section>
+    </main>
+  </div>
+  <footer class="footer">問題は山川出版社『詳説世界史』（世探704）の章立てに沿って作成したオリジナル問題です。<br>教科書本文の転載ではありません。表記は教科書・授業で使っている表記に合わせて確認してください。</footer>
+</div>
+<script>
+const chapters = [
+ {part:'第Ⅰ部　諸地域の歴史的特質の形成',n:1,title:'文明の成立と古代文明の特質',items:[
+  {q:'チグリス川・ユーフラテス川流域に成立した古代文明を何という？',a:'メソポタミア文明',alts:['メソポタミア'],o:['メソポタミア文明','エジプト文明','インダス文明','黄河文明'],e:'メソポタミアは「川のあいだの地」を意味し、都市国家や楔形文字などが発達した。'},
+  {q:'メソポタミアで粘土板に刻まれた文字は？',a:'楔形文字',alts:['くさび形文字'],o:['甲骨文字','楔形文字','神聖文字','ブラーフミー文字'],e:'葦などで粘土板に刻んだ、くさび形の跡を特徴とする文字。'},
+  {q:'バビロン第1王朝の王が制定した、復讐法で知られる法典は？',a:'ハンムラビ法典',alts:['ハムラビ法典'],o:['十二表法','ハンムラビ法典','マヌ法典','ローマ法大全'],e:'身分差を反映した規定を含む、古代メソポタミアの代表的な法典。'},
+  {q:'古代エジプトで神殿や墓などに用いられた絵画的な文字は？',a:'神聖文字',alts:['ヒエログリフ','聖刻文字'],o:['楔形文字','神聖文字','甲骨文字','ブラーフミー文字'],e:'ヒエログリフとも呼ばれる。石碑や神殿などに刻まれた。'},
+  {q:'インダス文明を代表する遺跡の一つで、現在のパキスタンにある都市遺跡は？',a:'モエンジョ＝ダーロ',alts:['モヘンジョダロ','モヘンジョ＝ダロ','モエンジョダロ'],o:['モエンジョ＝ダーロ','ハットゥシャ','ウル','長安'],e:'計画的な都市区画や排水施設などで知られるインダス文明の遺跡。'}]},
+ {part:'第Ⅰ部　諸地域の歴史的特質の形成',n:2,title:'中央ユーラシアと東アジア世界',items:[
+  {q:'草原地帯を移動しながら家畜を飼育する生活形態を何という？',a:'遊牧',alts:['遊牧生活'],o:['焼畑農業','遊牧','稲作','オアシス農業'],e:'中央ユーラシアの草原地帯では、馬や羊などを飼う遊牧が発達した。'},
+  {q:'紀元前221年に中国を統一し、皇帝の称号を初めて用いた秦の王は？',a:'始皇帝',alts:['秦の始皇帝','嬴政','えいせい'],o:['劉邦','始皇帝','項羽','武帝'],e:'始皇帝は郡県制や度量衡・文字の統一などを進めた。'},
+  {q:'前漢の武帝の命令で西域に派遣され、交通路開拓のきっかけをつくった人物は？',a:'張騫',alts:['ちょうけん'],o:['班超','張騫','玄奘','甘英'],e:'張騫の西域派遣を契機に、漢と西方諸地域との交流が進んだ。'},
+  {q:'中国と中央アジア・西アジアなどを結んだ、東西交易の陸路は？',a:'シルクロード',alts:['絹の道'],o:['スパイス・ルート','シルクロード','アンボイナ航路','香料諸島航路'],e:'絹などが運ばれ、人・宗教・技術も行き交った交易路。'},
+  {q:'漢字・儒教・仏教・律令制度などを共有しながら形成された地域的な文化圏は？',a:'東アジア文化圏',alts:['漢字文化圏'],o:['地中海文化圏','東アジア文化圏','イスラーム文化圏','ラテン文化圏'],e:'中国王朝の制度や文化が周辺地域に受容され、共通性をもつ文化圏が形成された。'}]},
+ {part:'第Ⅰ部　諸地域の歴史的特質の形成',n:3,title:'南アジア世界と東南アジア世界の展開',items:[
+  {q:'マウリヤ朝の最盛期に仏教を保護し、各地に教えを広めた王は？',a:'アショーカ王',alts:['アショーカ'],o:['チャンドラグプタ2世','アショーカ王','カニシカ王','ハルシャ王'],e:'アショーカ王は各地に磨崖碑・石柱碑を建て、ダルマを説いた。'},
+  {q:'仏教を開いた人物で、「目覚めた者」を意味する尊称で呼ばれる人物は？',a:'釈迦',alts:['ゴータマ＝シッダールタ','ガウタマ＝シッダールタ','ブッダ'],o:['マハーヴィーラ','釈迦','アショーカ','ヴァルダマーナ'],e:'釈迦（ゴータマ＝シッダールタ）は仏教の開祖。'},
+  {q:'グプタ朝の時代に発展し、インド古典文化の基礎となった古典語は？',a:'サンスクリット語',alts:['サンスクリット'],o:['パーリ語','サンスクリット語','アラビア語','ペルシア語'],e:'サンスクリット語による文学・学問が栄えた。'},
+  {q:'インドでバラモン教などを基盤に形成され、身分や多様な神々への信仰を含む宗教は？',a:'ヒンドゥー教',alts:['ヒンドゥー'],o:['ジャイナ教','ヒンドゥー教','ゾロアスター教','シク教'],e:'グプタ朝期以降に社会へ広く定着し、インド文化の大きな柱となった。'},
+  {q:'スマトラ島を中心に栄え、マラッカ海峡の海上交易を押さえた王国は？',a:'シュリーヴィジャヤ',alts:['シュリーヴィジャヤ王国','室利仏逝','スリヴィジャヤ'],o:['アンコール朝','シュリーヴィジャヤ','パガン朝','マジャパヒト王国'],e:'海上交易で繁栄し、大乗仏教の中心地としても知られた。'}]},
+ {part:'第Ⅰ部　諸地域の歴史的特質の形成',n:4,title:'西アジアと地中海周辺の国家形成',items:[
+  {q:'古代イランで広大な領域を支配し、ダレイオス1世のもとで最盛期を迎えた王朝は？',a:'アケメネス朝',alts:['アケメネス朝ペルシア','ペルシア帝国'],o:['ササン朝','アケメネス朝','パルティア','セレウコス朝'],e:'駅伝制や州の統治制度などを整え、広大な帝国を統治した。'},
+  {q:'善神アフラ＝マズダと悪神の対立を説く、古代イランの宗教は？',a:'ゾロアスター教',alts:['拝火教'],o:['マニ教','ゾロアスター教','ミトラ教','ユダヤ教'],e:'創始者はゾロアスターとされ、火を神聖視することから拝火教とも呼ばれる。'},
+  {q:'古代ギリシアの都市国家を何という？',a:'ポリス',alts:['都市国家'],o:['ポリス','オイコス','コロニア','ノモス'],e:'アテネやスパルタなど、独立性の高い都市国家が各地に成立した。'},
+  {q:'ギリシアの諸ポリスがアケメネス朝ペルシアの侵攻を退けた一連の戦争は？',a:'ペルシア戦争',alts:['ギリシア＝ペルシア戦争'],o:['ペロポネソス戦争','ペルシア戦争','ポエニ戦争','マケドニア戦争'],e:'マラトンの戦いやサラミスの海戦などを含む。'},
+  {q:'アレクサンドロス大王の東方遠征後、ギリシア文化とオリエント文化が融合した文化は？',a:'ヘレニズム文化',alts:['ヘレニズム'],o:['ミケーネ文化','ヘレニズム文化','クレタ文化','エトルリア文化'],e:'ギリシア語やギリシア文化が東方へ広がり、諸地域の文化と融合した。'}]},
+ {part:'第Ⅰ部　諸地域の歴史的特質の形成',n:5,title:'イスラーム教の成立とヨーロッパ世界の形成',items:[
+  {q:'ムハンマドが迫害を避け、メッカからメディナへ移住した出来事は？',a:'ヒジュラ',alts:['聖遷'],o:['ヒジュラ','ジハード','カリフ','スンナ'],e:'622年のヒジュラはイスラーム暦の紀元とされる。'},
+  {q:'イスラーム教の聖典は？',a:'クルアーン',alts:['コーラン'],o:['タルムード','クルアーン','ヴェーダ','新約聖書'],e:'神の啓示をまとめた聖典で、コーランとも呼ばれる。'},
+  {q:'ウマイヤ朝が都を置いた都市は？',a:'ダマスクス',alts:['ダマスカス'],o:['バグダード','ダマスクス','カイロ','メディナ'],e:'661年に成立したウマイヤ朝はシリアのダマスクスを都とした。'},
+  {q:'フランク王国の王で、カトリックに改宗し、メロヴィング朝の基礎を築いた人物は？',a:'クローヴィス',alts:['クロビス'],o:['クローヴィス','カール大帝','ピピン','テオドリック'],e:'クローヴィスの改宗は、フランク王国とローマ教会の結びつきを強めた。'},
+  {q:'800年にローマ教皇から皇帝の冠を授けられたフランク王は？',a:'カール大帝',alts:['シャルルマーニュ','カール1世'],o:['クローヴィス','カール大帝','オットー1世','ユスティニアヌス'],e:'カロリング朝のカール大帝は西ヨーロッパの広い地域を支配した。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:6,title:'イスラーム教の伝播と西アジアの動向',items:[
+  {q:'アッバース朝が都を置き、イスラーム世界の政治・文化の中心として栄えた都市は？',a:'バグダード',alts:['バグダッド'],o:['ダマスクス','バグダード','コルドバ','コンスタンティノープル'],e:'アッバース朝は750年に成立し、762年にバグダードを建設した。'},
+  {q:'アッバース朝の成立後、イスラーム世界で広く用いられた公用語・学術語は？',a:'アラビア語',alts:['アラビヤ語'],o:['ラテン語','アラビア語','ギリシア語','サンスクリット語'],e:'宗教・行政・学術の分野でアラビア語が広く用いられた。'},
+  {q:'インド洋交易や東南アジアの港市で、イスラーム教の伝播に大きな役割を果たした人々は？',a:'ムスリム商人',alts:['イスラーム商人','イスラーム教徒の商人'],o:['ヴァイキング','ムスリム商人','十字軍兵士','宣教師団'],e:'商人の往来を通じ、インド洋沿岸や東南アジアにイスラーム教が広がった。'},
+  {q:'11世紀にバグダードへ進出し、アッバース朝カリフからスルタンの称号を認められたトルコ系王朝は？',a:'セルジューク朝',alts:['大セルジューク朝'],o:['オスマン朝','セルジューク朝','サファヴィー朝','ムガル帝国'],e:'セルジューク朝は西アジアに勢力を広げ、スンナ派イスラームを保護した。'},
+  {q:'西ヨーロッパのキリスト教勢力が聖地イェルサレムなどの奪回を目指して行った遠征は？',a:'十字軍',alts:['十字軍運動'],o:['レコンキスタ','十字軍','大航海','宗教改革'],e:'11世紀末に始まり、東地中海世界に大きな影響を与えた。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:7,title:'ヨーロッパ世界の変容と展開',items:[
+  {q:'主君と家臣が土地などを媒介として結びつく、中世西ヨーロッパの社会制度は？',a:'封建制度',alts:['封建制'],o:['郡県制','封建制度','イクター制','科挙'],e:'主従関係を基礎とする政治・社会の仕組み。'},
+  {q:'領主の支配下で農民が耕作し、貢納や労役を負担した土地・経営単位は？',a:'荘園',alts:['マナー','荘園制'],o:['荘園','ポリス','ギルド','ノモス'],e:'中世ヨーロッパでは領主の直営地と農民保有地などから構成された。'},
+  {q:'東ローマ帝国（ビザンツ帝国）の首都で、現在のイスタンブルにあたる都市は？',a:'コンスタンティノープル',alts:['コンスタンティノポリス'],o:['ローマ','コンスタンティノープル','アンティオキア','アレクサンドリア'],e:'330年にコンスタンティヌス帝が都とし、東地中海の中心都市となった。'},
+  {q:'中世後期の西ヨーロッパで発展し、尖頭アーチや高い天井を特徴とする建築様式は？',a:'ゴシック様式',alts:['ゴシック建築','ゴシック'],o:['ロマネスク様式','ゴシック様式','ビザンツ様式','バロック様式'],e:'大きな窓やステンドグラスを取り入れた大聖堂が各地に建てられた。'},
+  {q:'信仰と理性の調和を目指し、スコラ学を大成した中世の神学者は？',a:'トマス＝アクィナス',alts:['トマス・アクィナス','トマスアクィナス'],o:['アウグスティヌス','トマス＝アクィナス','エラスムス','アベルラール'],e:'『神学大全』を著し、アリストテレス哲学をキリスト教神学に取り入れた。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:8,title:'東アジア世界の展開とモンゴル帝国',items:[
+  {q:'北宋の首都で、現在の開封にあたる都市は？',a:'開封',alts:['東京開封府','汴京'],o:['開封','臨安','長安','大都'],e:'北宋は開封を都とし、商業や都市文化が発達した。'},
+  {q:'北宋で流通し始めた、世界でも早い時期の紙幣は？',a:'交子',alts:['会子'],o:['交子','銀錠','元宝','銅銭'],e:'四川地方で生まれ、のちに政府も紙幣の発行を行った。'},
+  {q:'モンゴル諸部族を統一し、1206年に大ハンとなった人物は？',a:'チンギス＝ハン',alts:['チンギスハン','テムジン'],o:['フビライ','チンギス＝ハン','バトゥ','オゴタイ'],e:'テムジンは1206年にチンギス＝ハンの称号を得た。'},
+  {q:'中国を支配し、国号を元と定めて大都を都としたモンゴル皇帝は？',a:'フビライ',alts:['クビライ','クビライ＝ハン','フビライ＝ハン'],o:['オゴタイ','フビライ','バトゥ','ティムール'],e:'フビライは1271年に国号を元とし、南宋を滅ぼして中国を統一した。'},
+  {q:'モンゴル帝国が各地に設け、駅ごとに馬や宿泊施設を備えた交通・通信制度は？',a:'駅伝制',alts:['ジャムチ'],o:['駅伝制','科挙','イクター制','ザミンダーリー制'],e:'駅伝制は広大な帝国の情報伝達や人・物資の移動を支えた。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:9,title:'大交易・大交流の時代',items:[
+  {q:'東アフリカ・アラビア・インド・東南アジア・中国を結んだ海上交易圏は？',a:'インド洋交易圏',alts:['インド洋交易','インド洋交易ネットワーク'],o:['地中海交易圏','インド洋交易圏','バルト海交易圏','北海交易圏'],e:'季節風（モンスーン）を利用した交易で、港市が発展した。'},
+  {q:'ヴァスコ＝ダ＝ガマがインド航路を開く際に回ったアフリカ南端の岬は？',a:'喜望峰',alts:['きぼうほう'],o:['喜望峰','ホーン岬','ジブラルタル海峡','マラッカ海峡'],e:'ポルトガルの海洋進出を支えた、アフリカ南端の航路上の要地。'},
+  {q:'コロンブスが1492年に到達した、ヨーロッパ人が「新大陸」と認識したカリブ海の島々は？',a:'西インド諸島',alts:['カリブ諸島'],o:['東インド諸島','西インド諸島','フィリピン諸島','カナリア諸島'],e:'コロンブスはアジア到達を目指して西航し、カリブ海地域に到達した。'},
+  {q:'スペイン人コルテスが征服した、メキシコ高原を中心とする帝国は？',a:'アステカ王国',alts:['アステカ帝国'],o:['インカ帝国','アステカ王国','マヤ文明','トルテカ王国'],e:'コルテスらの侵攻により、16世紀初頭に滅亡した。'},
+  {q:'スペイン植民地で、先住民の労働力や貢納を植民者に割り当てた制度は？',a:'エンコミエンダ制',alts:['エンコミエンダ'],o:['アシエンダ制','エンコミエンダ制','ミッレト制','マンサブダール制'],e:'植民者に先住民の保護・キリスト教化を名目として労働・貢納を委ねた制度。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:10,title:'アジアの諸帝国の繁栄',items:[
+  {q:'1453年にコンスタンティノープルを征服し、オスマン帝国の基礎を固めたスルタンは？',a:'メフメト2世',alts:['メフメトⅡ世','征服王メフメト'],o:['スレイマン1世','メフメト2世','セリム1世','オスマン1世'],e:'メフメト2世の征服により、ビザンツ帝国は滅亡した。'},
+  {q:'サファヴィー朝が国教とし、オスマン帝国のスンナ派と対立したイスラームの宗派は？',a:'シーア派',alts:['シーア'],o:['スンナ派','シーア派','ハワーリジュ派','スーフィズム'],e:'サファヴィー朝は十二イマーム派を国教とした。'},
+  {q:'ムガル帝国の第3代皇帝で、宗教融和政策を進めた人物は？',a:'アクバル',alts:['アクバル帝'],o:['バーブル','アクバル','アウラングゼーブ','シャー＝ジャハーン'],e:'アクバルはヒンドゥー教徒との融和を進め、帝国の統合を図った。'},
+  {q:'後金を建て、のちの清の基礎を築いた女真（満州）人の指導者は？',a:'ヌルハチ',alts:['ヌルハチ（努爾哈赤）','努爾哈赤'],o:['ホンタイジ','ヌルハチ','康熙帝','乾隆帝'],e:'ヌルハチは女真諸部を統一し、1616年に後金を建国した。'},
+  {q:'清朝が中国支配に用い、官僚登用のために実施した試験制度は？',a:'科挙',alts:['科挙制度'],o:['科挙','郡県制','九品中正','律令制'],e:'科挙は儒学の知識などを問う官僚登用試験で、清代にも続いた。'}]},
+ {part:'第Ⅱ部　諸地域の交流・再編',n:11,title:'近世ヨーロッパ世界の動向',items:[
+  {q:'古代ギリシア・ローマの文化を再評価し、人間の価値や個性を重視した文化運動は？',a:'ルネサンス',alts:['文芸復興'],o:['宗教改革','ルネサンス','対抗宗教改革','啓蒙思想'],e:'14世紀頃にイタリアで始まり、ヨーロッパ各地に広がった。'},
+  {q:'1517年に「九十五か条の論題」を発表し、宗教改革の口火を切った人物は？',a:'ルター',alts:['マルティン＝ルター','マルティン・ルター'],o:['カルヴァン','ルター','エラスムス','ロヨラ'],e:'ルターは贖宥状（免罪符）の販売などを批判した。'},
+  {q:'ジュネーヴを拠点に予定説を唱え、宗教改革を進めた人物は？',a:'カルヴァン',alts:['ジャン＝カルヴァン','ジャン・カルヴァン'],o:['ツヴィングリ','カルヴァン','ルター','ロヨラ'],e:'カルヴァン派はスイスやフランス、ネーデルラントなどに広がった。'},
+  {q:'1648年に三十年戦争を終結させ、主権国家体制の基礎となった講和条約は？',a:'ウェストファリア条約',alts:['ウェストファリア講和条約'],o:['ユトレヒト条約','ウェストファリア条約','ナントの王令','アウクスブルクの和議'],e:'神聖ローマ帝国内の諸侯の主権などが確認された。'},
+  {q:'地動説を唱え、『天体の回転について』を著した天文学者は？',a:'コペルニクス',alts:['ニコラウス＝コペルニクス'],o:['ガリレイ','コペルニクス','ニュートン','ケプラー'],e:'太陽を中心に地球などが公転するという考えを体系化した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:12,title:'産業革命と環大西洋革命',items:[
+  {q:'18世紀後半のイギリスで始まり、機械制工業と工場制生産を広げた変化は？',a:'産業革命',alts:['工業革命'],o:['産業革命','農業革命','価格革命','金融革命'],e:'綿工業や製鉄業、蒸気機関の改良などを通じて生産構造が変化した。'},
+  {q:'蒸気機関を改良し、産業革命の進展に大きく貢献したイギリスの技術者は？',a:'ワット',alts:['ジェームズ＝ワット','ジェームズ・ワット'],o:['ニューコメン','ワット','アークライト','フルトン'],e:'ワットの改良した蒸気機関は工場や交通などに利用された。'},
+  {q:'1776年に北アメリカの13植民地が発表した、独立の正当性を宣言する文書は？',a:'アメリカ独立宣言',alts:['独立宣言'],o:['権利の章典','アメリカ独立宣言','人権宣言','合衆国憲法'],e:'トマス＝ジェファソンらが起草し、独立と自然権などを掲げた。'},
+  {q:'フランス革命期の1789年に採択され、自由・平等や人民主権を掲げた文書は？',a:'人権宣言',alts:['フランス人権宣言','人間と市民の権利の宣言'],o:['権利の章典','人権宣言','独立宣言','ナントの王令'],e:'正式には「人間と市民の権利の宣言」。フランス革命の理念を示した。'},
+  {q:'南米のベネズエラなどの独立運動を指導し、「解放者」と呼ばれた人物は？',a:'シモン＝ボリバル',alts:['ボリバル','シモン・ボリバル'],o:['サン＝マルティン','シモン＝ボリバル','イダルゴ','モレーロス'],e:'スペインからの独立を目指す南米諸地域の運動を指導した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:13,title:'イギリスの優位と欧米国民国家の形成',items:[
+  {q:'ナポレオン戦争後、ヨーロッパの国際秩序を再建するために開かれた会議は？',a:'ウィーン会議',alts:['ウィーン体制の会議'],o:['パリ講和会議','ウィーン会議','ベルリン会議','ヤルタ会談'],e:'1814〜15年に開かれ、正統主義と勢力均衡を柱とする秩序が形成された。'},
+  {q:'1848年にヨーロッパ各地で広がった、自由主義・民族主義を掲げる革命運動は？',a:'1848年革命',alts:['1848年の革命','諸国民の春'],o:['1848年革命','七月革命','名誉革命','フランス二月革命'],e:'フランスの二月革命をきっかけに、各地で革命が広がった。広く「諸国民の春」とも呼ばれる。'},
+  {q:'プロイセン首相として「鉄血政策」を進め、ドイツ統一を実現した人物は？',a:'ビスマルク',alts:['オットー＝フォン＝ビスマルク','ビスマルク公'],o:['メッテルニヒ','ビスマルク','ガリバルディ','カヴール'],e:'プロイセンを中心とするドイツ帝国の成立を主導した。'},
+  {q:'イタリア統一運動でサルデーニャ王国の首相を務め、外交を主導した人物は？',a:'カヴール',alts:['カブール','カミッロ＝カヴール'],o:['マッツィーニ','カヴール','ガリバルディ','ヴィットーリオ＝エマヌエーレ2世'],e:'フランスとの協力などを通じてイタリア統一を推進した。'},
+  {q:'アメリカ南北戦争中に奴隷解放宣言を発表した大統領は？',a:'リンカン',alts:['リンカーン','エイブラハム＝リンカン','エイブラハム・リンカーン'],o:['ワシントン','リンカン','ジェファソン','グラント'],e:'リンカンは北部を率い、1863年に奴隷解放宣言を発表した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:14,title:'アジア諸地域の動揺',items:[
+  {q:'オスマン帝国が19世紀に進めた、行政・軍事などの近代化改革は？',a:'タンジマート',alts:['タンズィマート','恩恵改革'],o:['タンジマート','洋務運動','明治維新','白蓮教徒の乱'],e:'1839年に始まる一連の改革で、法制度や行政の近代化を目指した。'},
+  {q:'1857年にインドで起こり、イギリスの支配に対する大規模な反乱となった出来事は？',a:'インド大反乱',alts:['シパーヒーの反乱','セポイの反乱'],o:['インド大反乱','太平天国の乱','義和団事件','アロー戦争'],e:'インド人傭兵（シパーヒー）らの反乱を契機に各地へ広がった。'},
+  {q:'1840年に始まった清とイギリスの戦争で、清が敗れて南京条約を結んだ戦争は？',a:'アヘン戦争',alts:['第一次アヘン戦争'],o:['アヘン戦争','アロー戦争','日清戦争','清仏戦争'],e:'南京条約により、清は香港島の割譲や開港などを認めた。'},
+  {q:'清末に曾国藩・李鴻章らが西洋の技術導入を進めた近代化運動は？',a:'洋務運動',alts:['洋務'],o:['変法運動','洋務運動','自強運動','戊戌の政変'],e:'「中体西用」を掲げ、軍事・産業面で西洋技術の導入を図った。'},
+  {q:'清末に康有為・梁啓超らが立憲君主制を目指して進めた改革運動は？',a:'戊戌の変法',alts:['戊戌変法','百日維新'],o:['洋務運動','戊戌の変法','辛亥革命','新文化運動'],e:'1898年に光緒帝のもとで進められたが、西太后らの反発で挫折した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:15,title:'帝国主義とアジアの民族運動',items:[
+  {q:'19世紀後半、列強が市場・原料供給地・投資先を求め、海外領土の獲得を進めた政策は？',a:'帝国主義',alts:['インペリアリズム'],o:['重商主義','帝国主義','自由放任主義','孤立主義'],e:'軍事力や経済力を背景に、アジア・アフリカなどへの支配を拡大した。'},
+  {q:'1884〜85年に開かれ、アフリカ分割の原則などが話し合われた国際会議は？',a:'ベルリン会議',alts:['ベルリン＝コンゴ会議'],o:['ウィーン会議','ベルリン会議','パリ講和会議','ワシントン会議'],e:'アフリカ分割をめぐる列強間の取り決めが進められた。'},
+  {q:'1885年にインドで設立され、民族運動の中心的組織となった団体は？',a:'インド国民会議',alts:['インド国民会議派','国民会議'],o:['インド国民会議','全インド＝ムスリム連盟','ブラフモ協会','青年トルコ党'],e:'当初は穏健な政治改革を求め、のちに独立運動を主導する組織となった。'},
+  {q:'清朝末期に列強の進出やキリスト教に反発して起こった、1900年前後の排外運動は？',a:'義和団事件',alts:['義和団の乱','北清事変'],o:['太平天国の乱','義和団事件','辛亥革命','黄巾の乱'],e:'「扶清滅洋」を掲げた運動で、列強の共同出兵を招いた。'},
+  {q:'中国で孫文らが清朝を倒し、1911年に始まった革命は？',a:'辛亥革命',alts:['辛亥の革命'],o:['辛亥革命','五・四運動','戊戌の変法','文化大革命'],e:'武昌蜂起をきっかけに清朝が倒れ、1912年に中華民国が成立した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:16,title:'第一次世界大戦と世界の変容',items:[
+  {q:'1914年、ボスニアのサラエヴォでオーストリア皇位継承者夫妻が殺害された事件は？',a:'サラエヴォ事件',alts:['サライェヴォ事件'],o:['サラエヴォ事件','血の日曜日事件','モロッコ事件','ファショダ事件'],e:'この事件をきっかけに国際危機が深まり、第一次世界大戦へとつながった。'},
+  {q:'1917年、レーニンらボリシェヴィキが臨時政府を倒したロシア革命は？',a:'十月革命',alts:['ボリシェヴィキ革命','十一月革命'],o:['二月革命','十月革命','三月革命','ブルジョワ革命'],e:'ロシア暦では10月、現在の暦では11月に起きたため、二つの呼び方がある。'},
+  {q:'第一次世界大戦後、ドイツに厳しい賠償や軍備制限を課した講和条約は？',a:'ヴェルサイユ条約',alts:['ベルサイユ条約'],o:['サン＝ジェルマン条約','ヴェルサイユ条約','トリアノン条約','ローザンヌ条約'],e:'1919年に調印され、戦後のヨーロッパ秩序の基礎となった。'},
+  {q:'ウィルソンの提唱などを背景に、第一次世界大戦後に設立された国際平和機構は？',a:'国際連盟',alts:['League of Nations'],o:['国際連盟','国際連合','欧州評議会','コミンテルン'],e:'1920年に発足したが、アメリカは加盟しなかった。'},
+  {q:'1919年、ヴェルサイユ条約への反発をきっかけに中国で起こった学生・民衆の運動は？',a:'五・四運動',alts:['五四運動'],o:['五・四運動','義和団事件','辛亥革命','新文化運動'],e:'山東問題などをめぐる反帝国主義・反軍閥の運動へと発展した。'}]},
+ {part:'第Ⅲ部　諸地域の結合・変容',n:17,title:'第二次世界大戦と新しい国際秩序の形成',items:[
+  {q:'1929年のニューヨーク株式市場の暴落をきっかけに世界へ広がった経済危機は？',a:'世界恐慌',alts:['大恐慌'],o:['世界恐慌','オイルショック','戦後不況','金融恐慌'],e:'各国で失業や生産縮小が進み、保護貿易やブロック経済が広がった。'},
+  {q:'ドイツでナチ党を率い、1933年に首相となった人物は？',a:'ヒトラー',alts:['アドルフ＝ヒトラー','アドルフ・ヒトラー'],o:['ムッソリーニ','ヒトラー','フランコ','ヒンデンブルク'],e:'ヒトラーは独裁体制を築き、侵略政策を進めた。'},
+  {q:'イタリアでファシスト党を率い、独裁体制を築いた人物は？',a:'ムッソリーニ',alts:['ベニート＝ムッソリーニ'],o:['ヒトラー','ムッソリーニ','フランコ','サラザール'],e:'1922年にローマ進軍を行い、政権を掌握した。'},
+  {q:'第二次世界大戦後、国際平和と安全保障を目的として1945年に発足した組織は？',a:'国際連合',alts:['国連','UN'],o:['国際連盟','国際連合','NATO','OECD'],e:'安全保障理事会や総会などを設け、国際協力を進める枠組みとなった。'},
+  {q:'1944年の会議で戦後の国際通貨体制の基本方針が定められた、その体制は？',a:'ブレトン＝ウッズ体制',alts:['ブレトンウッズ体制'],o:['金本位制','ブレトン＝ウッズ体制','ワシントン体制','ヴェルサイユ体制'],e:'IMF・世界銀行の設立につながり、ドルを基軸とする固定相場制を整えた。'}]},
+ {part:'第Ⅳ部　地球世界の課題',n:18,title:'冷戦と第三世界の台頭',items:[
+  {q:'1947年、アメリカが共産主義勢力の拡大を防ぐ方針を示した政策は？',a:'トルーマン＝ドクトリン',alts:['トルーマン・ドクトリン','トルーマン宣言'],o:['マーシャル＝プラン','トルーマン＝ドクトリン','ドミノ理論','モンロー主義'],e:'ギリシア・トルコへの支援を表明し、冷戦の本格化を示した。'},
+  {q:'1949年にアメリカや西ヨーロッパ諸国などが結成した集団防衛機構は？',a:'NATO',alts:['北大西洋条約機構','北大西洋条約機構（NATO）'],o:['ワルシャワ条約機構','NATO','ASEAN','SEATO'],e:'北大西洋条約に基づく軍事同盟で、冷戦下の西側陣営の基盤となった。'},
+  {q:'1955年、アジア・アフリカ諸国が植民地主義や国際協力を議論した会議は？',a:'アジア＝アフリカ会議',alts:['バンドン会議'],o:['サンフランシスコ会議','アジア＝アフリカ会議','ヤルタ会談','ジュネーヴ会議'],e:'インドネシアのバンドンで開かれ、平和十原則などが示された。'},
+  {q:'1962年、米ソ間で核戦争の危機が高まった、キューバをめぐる危機は？',a:'キューバ危機',alts:['キューバ・ミサイル危機'],o:['ベルリン危機','キューバ危機','スエズ危機','朝鮮危機'],e:'ソ連によるキューバへのミサイル配備をめぐり、米ソが激しく対立した。'},
+  {q:'冷戦下で、米ソいずれの陣営にも属さない立場をとったアジア・アフリカ諸国などは？',a:'非同盟諸国',alts:['非同盟諸国運動','非同盟運動'],o:['西側諸国','非同盟諸国','東側諸国','植民地帝国'],e:'非同盟運動は、独立した新興国が自立的な外交を目指した動き。'}]},
+ {part:'第Ⅳ部　地球世界の課題',n:19,title:'冷戦の終結と今日の世界',items:[
+  {q:'ゴルバチョフがソ連で進めた「再建」を意味する改革路線は？',a:'ペレストロイカ',alts:['ペレストロイカ政策'],o:['グラスノスチ','ペレストロイカ','ネップ','デタント'],e:'経済・政治体制の改革を目指した政策で、情報公開（グラスノスチ）も進められた。'},
+  {q:'1989年にベルリンの壁が開放された後、1990年に実現した出来事は？',a:'ドイツ統一',alts:['東西ドイツ統一','ドイツ再統一'],o:['ドイツ統一','ソ連解体','EU発足','ユーゴスラヴィア統一'],e:'東西ドイツは1990年10月に統一された。'},
+  {q:'1991年に解体し、冷戦終結の大きな節目となった国家は？',a:'ソ連',alts:['ソビエト連邦','ソヴィエト連邦','ソビエト社会主義共和国連邦'],o:['ユーゴスラヴィア','ソ連','ワルシャワ条約機構','チェコスロヴァキア'],e:'ソ連は1991年12月に解体し、複数の独立国家が成立した。'},
+  {q:'1993年に発効し、ヨーロッパ統合を大きく進めた条約は？',a:'マーストリヒト条約',alts:['欧州連合条約'],o:['ローマ条約','マーストリヒト条約','リスボン条約','パリ条約'],e:'欧州連合（EU）の創設につながり、経済・通貨統合などを進めた。'},
+  {q:'人・モノ・資本・情報の国境を越えた結びつきが世界規模で深まる現象は？',a:'グローバル化',alts:['グローバリゼーション'],o:['ブロック経済','グローバル化','保護貿易','鎖国'],e:'通信・交通の発達や市場統合などにより、世界の相互依存が強まる現象。'}]}
+];
+
+const $ = id => document.getElementById(id);
+let mode='choice', queue=[], current=0, answers=[], lastSettings={chapter:'all',count:'10',mode:'choice'};
+let stats = loadStats();
+function loadStats(){try{return JSON.parse(localStorage.getItem('yhQuizStats')||'{"answered":0,"correct":0}')}catch(e){return {answered:0,correct:0}}}
+function saveStats(){try{localStorage.setItem('yhQuizStats',JSON.stringify(stats))}catch(e){}}
+function updateStats(){$('totalAnswered').textContent=stats.answered;$('accuracy').textContent=stats.answered?Math.round(stats.correct/stats.answered*100)+'%':'—'}
+function allItems(){return chapters.flatMap(c=>c.items.map((item,i)=>({...item,chapter:c.n,title:c.title,id:`${c.n}-${i}`})))}
+function optionMarkup(item){return item.o.map((o,i)=>`<button class="choice" type="button" data-index="${i}"><span class="letter">${'ABCD'[i]}</span><span>${o}</span></button>`).join('')}
+function norm(s){return String(s||'').trim().toLowerCase().replace(/[\s　・＝=「」『』（）()]/g,'').replace(/[‐‑–—-]/g,'')}
+function isCorrect(value,item){const acceptable=[item.a,...(item.alts||[])].map(norm);return acceptable.includes(norm(value))}
+function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fillSelect(){const sel=$('chapterSelect');let html='<option value="all">全章から出題</option>';let part='';for(const c of chapters){if(c.part!==part){if(part)html+='</optgroup>';html+=`<optgroup label="${c.part}">`;part=c.part}html+=`<option value="${c.n}">第${c.n}章　${c.title}</option>`}html+='</optgroup>';sel.innerHTML=html}
+function buildChapterCards(){let html='',part='';for(const c of chapters){if(c.part!==part){html+=`<div class="part-heading">${c.part}</div>`;part=c.part}html+=`<button class="chapter-card" type="button" data-chapter="${c.n}"><span class="chapter-no">CHAPTER ${String(c.n).padStart(2,'0')}</span><strong>${c.title}</strong><small>${c.items.length}問収録</small></button>`}$('chapterGrid').innerHTML=html;document.querySelectorAll('.chapter-card').forEach(b=>b.addEventListener('click',()=>{$('chapterSelect').value=b.dataset.chapter;startQuiz()}))}
+function setMode(next){mode=next;document.querySelectorAll('.mode-btn').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode))}
+document.querySelectorAll('.mode-btn').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+function startQuiz(custom=null){const ch=$('chapterSelect').value;let pool=custom||allItems().filter(x=>ch==='all'||x.chapter===Number(ch));if(!custom){const n=$('countSelect').value;pool=shuffle(pool);if(n!=='all')pool=pool.slice(0,Math.min(Number(n),pool.length))}if(!pool.length)return;lastSettings={chapter:ch,count:$('countSelect').value,mode};queue=pool;current=0;answers=[];$('welcome').classList.add('hidden');$('result').classList.remove('show');$('quiz').classList.add('show');renderQuestion()}
+function renderQuestion(){const item=queue[current];$('chapterChip').textContent=`第${item.chapter}章　${item.title}`;$('qCount').textContent=`${current+1} / ${queue.length}`;$('progressBar').style.width=`${current/queue.length*100}%`;$('questionType').textContent=mode==='choice'?'次の説明にあてはまる用語は？':'説明を読んで、用語を入力しよう。';$('questionText').textContent=item.q;$('feedback').className='feedback';$('nextBtn').classList.add('hidden');$('answerArea').innerHTML=mode==='choice'?`<div class="choices">${optionMarkup(item)}</div>`:`<div class="typing-row"><input class="typing-input" id="typedAnswer" type="text" autocomplete="off" placeholder="用語を入力" aria-label="解答"><button class="typing-submit" id="typingSubmit" type="button">答え合わせ</button></div>`;if(mode==='choice'){document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{const idx=Number(btn.dataset.index);submitAnswer(item.o[idx],item,btn)}))}else{$('typingSubmit').addEventListener('click',()=>submitAnswer($('typedAnswer').value,item));$('typedAnswer').addEventListener('keydown',e=>{if(e.key==='Enter')submitAnswer($('typedAnswer').value,item)});$('typedAnswer').focus()}}
+function submitAnswer(value,item,clicked=null){if(answers[current])return;const correct=isCorrect(value,item);answers[current]={item,value,correct};stats.answered++;if(correct)stats.correct++;saveStats();updateStats();if(mode==='choice'){document.querySelectorAll('.choice').forEach(btn=>{btn.disabled=true;const label=btn.querySelector('span:last-child').textContent;if(isCorrect(label,item))btn.classList.add('correct');else if(btn===clicked)btn.classList.add('wrong')})}else{$('typedAnswer').disabled=true;$('typingSubmit').disabled=true}const fb=$('feedback');fb.className='feedback show'+(correct?'':' bad');$('feedbackTitle').textContent=correct?'正解！':'不正解';$('feedbackAnswer').textContent=`正解：${item.a}`;$('feedbackExplain').textContent=item.e;$('nextBtn').textContent=current===queue.length-1?'結果を見る →':'次の問題 →';$('nextBtn').classList.remove('hidden');$('progressBar').style.width=`${(current+1)/queue.length*100}%`}
+function nextQuestion(){if(!answers[current])return;if(current<queue.length-1){current++;renderQuestion()}else showResult()}
+function showResult(){const correct=answers.filter(a=>a&&a.correct).length;const wrong=answers.filter(a=>a&&!a.correct);$('quiz').classList.remove('show');$('result').classList.add('show');$('resultScore').textContent=`${correct} / ${queue.length}`;const pct=Math.round(correct/queue.length*100);$('resultMessage').textContent=pct===100?'全問正解！この調子で次の章へ。':pct>=80?'いい調子！間違えた用語を確認して仕上げよう。':pct>=60?'あと一歩。間違えた用語を復習して定着させよう。':'解説を確認して、もう一度チャレンジしよう。';$('retryWrongBtn').disabled=!wrong.length;$('retryWrongBtn').style.opacity=wrong.length?1:.45;$('missedList').innerHTML=wrong.length?wrong.map(a=>`<div class="missed-item"><strong>${a.item.a}</strong><p>${a.item.q}</p><p>ポイント：${a.item.e}</p></div>`).join(''):'<div class="empty">間違いなし！すべて正解です。</div>'}
+function goHome(){$('quiz').classList.remove('show');$('result').classList.remove('show');$('welcome').classList.remove('hidden')}
+$('startBtn').addEventListener('click',()=>startQuiz());$('nextBtn').addEventListener('click',nextQuestion);$('quitBtn').addEventListener('click',goHome);$('homeBtn').addEventListener('click',goHome);$('againBtn').addEventListener('click',()=>{ $('chapterSelect').value=lastSettings.chapter;$('countSelect').value=lastSettings.count;setMode(lastSettings.mode);startQuiz()});$('retryWrongBtn').addEventListener('click',()=>{const wrong=answers.filter(a=>a&&!a.correct).map(a=>a.item);if(wrong.length)startQuiz(wrong)});
+fillSelect();buildChapterCards();updateStats();
+</script>
+</body>
+</html>
